@@ -1,0 +1,21 @@
+h1 {
+    color: blueviolet;
+}
+h2{
+    color: black;
+}
+
+div{
+    background:white;
+}
+    
+ #qe{
+    
+    direction: rtl;
+}
+body{
+    background: rgba(214, 209, 188, 0.266);
+}
+.id{
+    font-size:90px
+}

@@ -1,0 +1,464 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title> برنامج فزعة التطوعي</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body dir="rtl">
+    <!-- لما حطيت ب <body dir="rtl" ما عاد في داعي لحط بكل div align="right" >
+        وغير هيك كنت حاطة lable قيل input-->
+    <form method="get" >
+<fieldset>
+    <h1 >برنامج فزعة التطوعي</h1>
+    <p >..... برنامج فزعة التطوعي </p>
+    <p > هو فريق من المتطوعين الراغبيين في ترك بصمة إيجابية في المجتمع</p>
+    <p > يتبع هذا البرنامج مباشرةً ( السويداء المستدامة)</p>
+<hr>
+</fieldset>
+<fieldset >
+    <div >
+<h2 > الاسم الثلاثي</h2>
+<input  type="text" placeholder="إجابتك" required>
+    </div>
+</fieldset>
+<br> <br>
+<fieldset>
+     <div>
+    <h2 > الجنس</h2>
+
+<input id="ذكر" type="radio" value="ذكر" name="الجنس" required>
+<label for="ذكر">ذكر</label>
+
+    </div>
+    
+     <div >
+
+ <input id="أنثى" type="radio" name="الجنس" required>
+        <label for="أنثى">أنثى</label>
+
+        </div>
+</fieldset>
+    <br> <br> 
+        <fieldset>
+            <div >
+<h2> رقم الواتساب يبدأ ب 09</h2>
+
+<input type="tel" placeholder="09...." required>
+            </div>
+</fieldset>
+<br> <br>
+<fieldset>
+                <div >
+<h2>عنوان البريد الألكتروني (الأيميل ) إن وجد</h2>
+<input type="email" placeholder="text@gmail.com">
+                </div>
+</fieldset>
+<br> <br>
+<fieldset>
+            <div>
+<h2> مكان الأقامة الحالي</h2>
+<input list="مكان الأقامة" name="مكان الأقامة" placeholder="اختيار" >
+<datalist id="مكان الأقامة">
+    <option value="الريف">
+    <option value="المدينة">
+</div>
+</fieldset>
+<br> <br>
+<fieldset>
+
+                <div >
+                    <h2> العمر</h2>
+                    
+<input list="العمر" name=" العمر" placeholder="اختيار" >
+<datalist id="العمر">
+    <optgroup اختيار> 
+<option value="أقل من 18">
+<option value="من 18 إلى 25 سنة">
+<option value="من 26 إلى 35 سنة">
+<option value="من 36 إلى 45 سنة">
+<option value="من 46 إلى 55 سنة">
+<option value="أكثر من 55 سنة">
+
+</div>
+</fieldset>
+<br> <br>
+<fieldset>
+
+    <div >
+<h2> المؤهل العلمي؟</h2>
+
+<input id=" لا يوجد" type="radio" name="المؤهل العلمي؟" >
+<label for="لا يوجد"> لا يوجد</label>
+
+    </div>
+    <div > 
+<input id="ابتدائي" type="radio" name="المؤهل العلمي؟">
+
+        <label for="ابتدائي">ابتدائي</label>
+    </div>
+    <div >
+<input id=" إعدادي" type="radio" name="المؤهل العلمي؟" >
+        <label for="إعدادي">إعدادي</label>
+
+    </div>
+    <div >
+<input id=" ثانوي" type="radio" name="المؤهل العلمي؟" >
+        <label for="ثانوي">ثانوي</label>
+
+    </div>
+   <div >
+<input id="معهد متوسط" type="radio" name="المؤهل العلمي؟" >
+        <label for="معهد متوسط"> معهد متوسط</label>
+
+
+    </div>
+    <div >
+<input id=" طالب جامعي" type="radio" name="المؤهل العلمي؟" >
+        <label for="طالب جامعي"> طالب جامعي</label>
+
+    </div>
+    <div >
+<input id=" جامعي خريج" type="radio" name="المؤهل العلمي؟" >
+        <label for="جامعي خريج">جامعي خريج</label>
+
+    </div>
+</fieldset> 
+<br> <br>
+<fieldset>
+<div >
+<h2>مجال تخصصك الأكاديمي او المهني (إن وجد)</h2>
+
+<input id="الطب / التمريض / العلوم الصحية" type="checkbox" >
+<label for="الطب / التمريض / العلوم الصحية"> الطب/ التمريض/ العلوم الصحية</label>
+
+</div>
+<div>
+<input id="الهندسة(جمبع الأختصاصات)" type="checkbox" >
+<label for="الهندسة (جميع الأختصاصات)"> الهندسة(جمبع الأختصاصات)</label>
+
+</div>
+<div >
+<input id="تكنولوجيا المعلومات / علوم الحاسوب" type="checkbox" >
+<label for="تكنولوجيا/ علوم الحاسوب"> تكنولوجيا/ علم الحاسوب</label>
+
+</div>
+<div >
+<input id="العلوم ( كيمياء, فيزياء, أحياء) " type="checkbox" >
+<label for="العلوم ( كيمياء , فيزياء , أحياء)"> العلوم (كيمياء, فيزياء, أحياء)</label>
+
+</div>
+<div >
+<input id="الزراعة / البيطرة" type="checkbox" >
+<label for="الزراعة/ البيطرة"> الزراعة / البيطرة</label>
+
+</div>
+<div>
+<input id="العلوم الأجتماعية / علم النفس / علم الأجتماعية" type="checkbox" >
+<label for="العلوم الأجنماعية/ علم النفس / علم الأجتماعية"> العلوم الأجتماعية/ علم النفس / علم الأجتماعية</label>
+
+</div>
+  <div >
+<input id="التربية / التعليم" type="checkbox" >
+<label for="التربية / التعليم"> التربية/ التعليم</label>
+
+
+</div>
+<div>
+<input id="الإعلام / الصحافة" type="checkbox" >
+    <label for="الإعلام / الصحافة"> الإعلام / الصحافة</label>
+
+</div>
+<div >
+<input id="الاقتصاد / العلوم السياسية" type="checkbox">
+    <label for="الاقتصاد / العلوم السياسية"> الاقتصاد / العلوم السياسية</label>
+
+</div>
+<div >
+<input id="الآداب / اللغات" type="checkbox" >
+    <label for="الآداب/ اللغات"> الآداب / اللغات</label>
+
+</div>
+<div>
+    <input id="القانون / الحقوق" type="checkbox" >
+    <label for="القانون / الحقوق "> القانون / الحقوق</label>
+
+</div>
+<div >
+<input id="الفنون / التصميم / العمارة" type="checkbox" >
+    <label for="الفنون / التصميم / العمارة"> الفنون/ التصميم/  العمارة</label>
+
+</div>
+<div>
+    <input id="إدارة /  التسويق / المحاسبة" type="checkbox">
+    <label for="إدارة / التسويق / المحاسبة"> إدارة / التسويق/ المحاسبة</label>
+
+</div>
+<div >
+    <input  type="checkbox" >
+    <label for="أخرى"> :أخرى</label>
+
+    <br>
+<input id="أخرى" type="text" >
+</fieldset>
+<br> <br>
+<fieldset>
+<div>
+<h2> هل لديك خبرة سابقة في العمل الميداني أو جمع البيانات؟؟</h2>
+        <input id="نعم . لدي خبرة كبيرة (أكثر من 3 سنوات)" type="radio" name="خبرة سابقة" >
+    <label for="نعم , لدي خبرة كبيرة  (أكثر من 3 سنوات)"> نعم, لدي خبرة كبيرة ( أكثر من 3 سنوات)</label>
+
+</div>
+<div>
+<input id="12" type="radio" name="خبرة سابقة" >
+<label for="12"> نعم , لدي خبرة متوسطة (من سنة إلى سنتين)</label>
+
+<div>
+<input id="13" type="radio" name="خبرة سابقة" >
+<label for="13"> لدي خبرة بسيطة </label>
+
+</div>
+<div >
+<input id="14" type="radio" name="خبرة سابقة" >
+<label for="14"> لا لكنها أول تجربة لي</label>
+
+</div>
+</fieldset>
+<br> <br>
+<fieldset>
+<div >
+<h2> ما نوع المهام التي تفضل المشاركة فيها؟( يمكن أختيار أكثر من خيار)</h2>
+<input id="15" type="checkbox" >
+<label for="15">جمع البيانات ميدانية- إحصاء وتحليل</label>
+
+</div>
+<div >
+<input id="16" type="checkbox">
+<label for="16">إدخال البيانات</label>
+
+</div>
+<div >
+<input id="17" type="checkbox">
+<label for="17"> تنسيق الفرق</label>
+
+</div>
+<div >
+<input id="18" type="checkbox" >
+<label for="18"> التصوير أو توثيق</label>
+
+
+</div>
+<div>
+<input id="19" type="checkbox" >
+<label for="19"> دعم فني أو لوجستي</label>
+
+</div>
+
+<div>
+<input id="20" type="checkbox" >
+<label for="20"> ميدانية مباشرة</label>
+
+</div>
+<div>
+<input id="21" type="checkbox" >
+<label for="21"> أعمال مكتبية</label>
+
+</div>
+<div>
+<input id="22" type="checkbox" >
+<label for="22"> تدريب وتوعية</label>
+
+</div>
+<div>
+<input id="23" type="checkbox" >
+<label for="23"> تخطيط وتنظيم</label>
+
+</div>
+<div >
+<input id="24" type="checkbox" >
+<label for="24"> قائد فريق تطوعي</label>
+
+</div>
+</fieldset>
+<br> <br>
+<fieldset>
+<div>
+<h2>كم عدد الساعات التي يمكنك التطوع بها أسبوعياً</h2>
+<input id="25" type="radio" name="عدد الساعات التي يمكنك التطوع بها أسبوعياً" >
+<label for="25"> أقل من 5 ساعات</label>
+
+</div>
+<div>
+<input id="26" type="radio" name="عدد الساعات التي يمكنك التطوع بها أسبوعياً">
+<label for="26">  من 5-10 ساعات</label>
+
+</div>
+<div >
+<input id="27" type="radio" name="عدد الساعات التي يمكنك التطوع بها أسبوعياً" >
+<label for="27">من 10-20 ساعة</label>
+
+</div>
+<div >
+<input id="28" type="radio" name="عدد الساعات التي يمكنك التطوع بها أسبوعياً" >
+<label for="28">أكثر من 20 ساعة </label>
+
+</div>
+<div>
+<input id="29" type="radio" name="عدد الساعات التي يمكنك التطوع بها أسبوعياً" >
+<label for="29"> غير محدد - حسب الحاجة</label>
+
+
+</div>
+</fieldset>
+<br> <br>
+<fieldset>
+    <div >
+<h2> ما هي فترات التوفر المناسبة لك خلال أيام الأسبوع؟؟</h2>
+<input id="30" type="checkbox">
+<label for="30"> صباحاً</label>
+
+    </div>
+        <div>
+<input id="31" type="checkbox">
+<label for="31"> مساءً</label>
+
+        </div>
+                <div >
+<input id="32" type="checkbox" >
+<label for="32"> عطلات نهاية الأسبوع</label>
+
+
+                </div>
+                      <div>
+<input id="33" type="checkbox" >
+          <label for="33"> متفرغ</label>
+
+                      </div>
+    <div>
+<input id="34" type="checkbox" >
+<label for="34"> حسب المهمة</label>
+
+    </div>
+</fieldset>
+<br> <br> 
+<fieldset>
+        <div>
+<h2>هل لديك وسيلة نقل تمكنك من التنقل بين المناطق؟؟</h2>
+<input id="35" type="radio" name="لديك وسيلة نقل" >
+<label for="35">نعم</label>
+
+        </div>
+                <div>
+<input id="36" type="radio" name="لديك وسيلة نقل" >
+<label for="36">لا</label>
+
+                </div>
+                      <div>
+  <input id="37" type="radio" name="لديك وسيلة نقل" >
+        <label for="37"> أحياناً</label>
+
+                      </div>
+</fieldset>
+<br> <br>
+<fieldset>
+<div>
+<h2> ما مدى التزامك بإكمال المهام التطوعية بعد الموافقة عليها؟؟</h2>
+  <input id="38" type="radio" name="ما مدى التزامك بإكمال المهام التطوعية " >
+<label for="38"> ملتزم جداً</label>
+
+</div>
+<div>
+  <input id="39" type="radio" name="ما مدى التزامك بإكمال المهام التطوعية " >
+
+<label for="39"> غالباً ملتزم</label>
+</div>
+<div>
+  <input id="40" type="radio" name="ما مدى التزامك بإكمال المهام التطوعية " >
+<label for="40"> أحياناً أواجه صعوبات</label>
+
+</div>
+<div>
+  <input id="41" type="radio" name="ما مدى التزامك بإكمال المهام التطوعية " >
+<label for="41"> غير متأكد</label>
+
+</div>
+</fieldset>
+<br> <br>
+<fieldset>
+    <div>
+<h2> ما هي توقعاتك من خلال تطوعك في برنامج الفزعة؟؟</h2>
+  <input id="42" type="checkbox" >
+<label for="42"> اكتساب خبرة</label>
+
+    <div>
+  <input id="43" type="checkbox" >
+<label for="43"> خدمة المجتمع</label>
+
+    </div>
+        <div >
+  <input id="44" type="checkbox" >
+<label for="44"> بناء شبكة العلاقات</label>
+
+        </div>
+        <div>
+  <input id="45" type="checkbox" >
+<label for="45"> الحصول على شهادة المشاركة</label>
+
+        </div>
+                <div>
+  <input id="46" type="checkbox">
+<label for="46"> تطوير المهارات</label>
+
+                </div>
+</fieldset> 
+<br> <br>
+<fieldset>
+                <div>
+<h2>كيف تعرفت أو سمعت عن برنامج فزعة التطوعي</h2>
+  <input id="47" type="radio" name="كيف تعرفت أو سمعت عن برنامج فزعة التطوعي" >
+<label for="47"> من خلال زميل أو صديق</label>
+
+                </div>
+                            <div>
+  <input id="48" type="radio" name="كيف تعرفت أو سمعت عن برنامج فزعة التطوعي" >
+    <label for="48"> عبر وسائل التواصل الأجتماعي( فيسبوك , إنستغرام , تويتر...)</label>
+
+                            </div>
+                                <div>
+  <input id="49" type="radio" name="كيف تعرفت أو سمعت عن برنامج فزعة التطوعي" >
+                 <label for="49"> من خلال المدرسة أو الجامعة</label>
+
+                   </div>
+                                      <div>
+  <input id="50" type="radio" name="كيف تعرفت أو سمعت عن برنامج فزعة التطوعي">
+                 <label for="50"> من خلال فعالية أو المعرض</label>
+
+                                      </div>
+                                                                <div>
+  <input id="51" type="radio" name="كيف تعرفت أو سمعت عن برنامج فزعة التطوعي" >
+                             <label for="51"> عبر البريد الإلكتروني أو النشرة الأخبارية</label>
+
+                                                                </div>
+                         <div>  
+                            <input id="52" type="radio" name="كيف تعرفت أو سمعت عن برنامج فزعة التطوعي" >
+                             <label class="qw">عن طريق محرك البحث مثل google</label>
+  
+                         </div>
+</fieldset>
+<br> <br>
+<fieldset>
+     <div>
+<h2> هل لديك ملاحظات أو أقتراحات لتطوير عمل البرنامج التطوعي ؟؟</h2>
+<input type="text" placeholder="إجابتك" required >
+</fieldset>
+<br>
+     <div>
+
+<input type="submit" id="id">
+     </div>
+    </form>
+    <script src="main.js"></script>
+</body>
+</html>
+</body>
+</html>
